@@ -1,0 +1,9 @@
+a person
+a car
+a traffic light
+a truck
+a motorcycle
+a bicycle
+a cat
+a trash can
+a traffic sign

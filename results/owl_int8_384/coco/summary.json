@@ -1,0 +1,16 @@
+{
+  "engine": "engines/owl_int8_384.engine",
+  "threshold": 0.1,
+  "images": 5000,
+  "mAP": 0.0,
+  "fps": 32.1,
+  "latency_ms": 31.18,
+  "ap_per_label": {
+    "a person": 0.0,
+    "a car": 0.0,
+    "a chair": 0.0,
+    "a book": 0.0,
+    "a bottle": 0.0,
+    "a traffic light": 0.0
+  }
+}

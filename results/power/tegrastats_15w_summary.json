@@ -1,0 +1,10 @@
+{
+  "power_mode": "15W",
+  "engine": "owl_fp16_768",
+  "samples": 67,
+  "vdd_in_w": 8.7,
+  "vdd_cpu_gpu_w": 3.61,
+  "vdd_soc_w": 2.0,
+  "total_chip_w": 5.6,
+  "gpu_freq_pct": 58.7
+}

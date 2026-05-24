@@ -1,0 +1,4 @@
+*.engine
+*.csv
+*.mp4
+data/coco/
